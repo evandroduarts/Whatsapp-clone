@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>WhatsApp Web Clone - Tema Escuro</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="app">
+    <aside id="sidebar">
+      <header>
+        <div id="profile">
+          <img src="img/aham.jpg" alt="Meu perfil" 
+               onerror="this.onerror=null;this.src='https://i.ibb.co/y6jD3nM/default-avatar.png';" />
+          <button id="new-chat-btn" title="Novo chat">+</button>
+        </div>
+        <div id="search">
+          <input type="text" id="search-input" placeholder="Procurar ou começar uma nova conversa" />
+        </div>
+      </header>
+      <div id="chat-list"></div>
+    </aside>
+
+    <main id="chat-window">
+      <header id="chat-header" style="display:none;">
+        <img id="chat-profile-pic" src="" alt="Foto do contato" />
+        <div id="chat-info">
+          <h2 id="chat-name"></h2>
+          <span id="chat-status"></span>
+        </div>
+        <button id="menu-btn">⋮</button>
+      </header>
+      <section id="chat-messages">
+        <div id="start-screen">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" 
+               alt="WhatsApp" width="100" />
+          <h1>WhatsApp</h1>
+          <p>Selecione um contato para começar a conversar</p>
+        </div>
+      </section>
+      <footer id="chat-input-area" style="display:none;">
+        <textarea id="message-input" placeholder="Digite uma mensagem"></textarea>
+        <button id="send-btn">➤</button>
+      </footer>
+    </main>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
